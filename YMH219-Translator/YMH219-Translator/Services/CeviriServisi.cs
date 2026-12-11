@@ -1,5 +1,7 @@
 ﻿using System.Net.Http;
+using System.Text.Json;
 using System.Threading.Tasks;
+using YMH219_Translator.Models;
 
 namespace YMH219_Translator.Services
 {
@@ -9,8 +11,10 @@ namespace YMH219_Translator.Services
 
         public async Task<string> CevirAsync(string metin, string kaynakDil, string hedefDil)
         {
-            // Henüz boş. Adım adım dolduracağız.
-            throw new NotImplementedException();
+            string adres = $"https://api.mymemory.translated.net/get?q={Uri.EscapeDataString(metin)}&langpair={kaynakDil}|{hedefDil}";
+            string json = await _istemci.GetStringAsync(adres);
+            var yanit = JsonSerializer.Deserialize<MyMemoryYanit>(json);
+            return yanit?.ResponseData?.TranslatedText ?? "";
         }
     }
 }

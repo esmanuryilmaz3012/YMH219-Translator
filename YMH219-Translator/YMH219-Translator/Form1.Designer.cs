@@ -29,53 +29,36 @@
         private void InitializeComponent()
         {
             btnCevir = new Button();
-            lblSonuc = new Label();
-            lblDurum = new Label();
             txtKaynakMetin = new TextBox();
             cmbKaynakDil = new ComboBox();
             cmbHedefDil = new ComboBox();
+            txtSonuc = new TextBox();
+            lblDurum = new Label();
             SuspendLayout();
             // 
             // btnCevir
             // 
-            btnCevir.Location = new Point(435, 74);
+            btnCevir.Location = new Point(454, 261);
             btnCevir.Name = "btnCevir";
             btnCevir.Size = new Size(75, 23);
             btnCevir.TabIndex = 0;
             btnCevir.Text = "Çevir";
             btnCevir.UseVisualStyleBackColor = true;
             // 
-            // lblSonuc
-            // 
-            lblSonuc.AutoSize = true;
-            lblSonuc.Location = new Point(413, 191);
-            lblSonuc.Name = "lblSonuc";
-            lblSonuc.Size = new Size(38, 15);
-            lblSonuc.TabIndex = 1;
-            lblSonuc.Text = "label1";
-            // 
-            // lblDurum
-            // 
-            lblDurum.AutoSize = true;
-            lblDurum.Location = new Point(534, 183);
-            lblDurum.Name = "lblDurum";
-            lblDurum.Size = new Size(38, 15);
-            lblDurum.TabIndex = 2;
-            lblDurum.Text = "label2";
-            // 
             // txtKaynakMetin
             // 
-            txtKaynakMetin.Location = new Point(374, 350);
+            txtKaynakMetin.Location = new Point(33, 37);
             txtKaynakMetin.Multiline = true;
             txtKaynakMetin.Name = "txtKaynakMetin";
-            txtKaynakMetin.Size = new Size(100, 23);
+            txtKaynakMetin.ScrollBars = ScrollBars.Vertical;
+            txtKaynakMetin.Size = new Size(693, 122);
             txtKaynakMetin.TabIndex = 3;
             // 
             // cmbKaynakDil
             // 
             cmbKaynakDil.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbKaynakDil.FormattingEnabled = true;
-            cmbKaynakDil.Location = new Point(261, 121);
+            cmbKaynakDil.Location = new Point(128, 218);
             cmbKaynakDil.Name = "cmbKaynakDil";
             cmbKaynakDil.Size = new Size(121, 23);
             cmbKaynakDil.TabIndex = 4;
@@ -84,21 +67,40 @@
             // 
             cmbHedefDil.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbHedefDil.FormattingEnabled = true;
-            cmbHedefDil.Location = new Point(240, 162);
+            cmbHedefDil.Location = new Point(255, 237);
             cmbHedefDil.Name = "cmbHedefDil";
             cmbHedefDil.Size = new Size(121, 23);
             cmbHedefDil.TabIndex = 5;
+            // 
+            // txtSonuc
+            // 
+            txtSonuc.Location = new Point(33, 290);
+            txtSonuc.Multiline = true;
+            txtSonuc.Name = "txtSonuc";
+            txtSonuc.ReadOnly = true;
+            txtSonuc.ScrollBars = ScrollBars.Vertical;
+            txtSonuc.Size = new Size(693, 122);
+            txtSonuc.TabIndex = 6;
+            // 
+            // lblDurum
+            // 
+            lblDurum.AutoSize = true;
+            lblDurum.Location = new Point(534, 183);
+            lblDurum.Name = "lblDurum";
+            lblDurum.Size = new Size(44, 15);
+            lblDurum.TabIndex = 2;
+            lblDurum.Text = "Durum";
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(txtSonuc);
             Controls.Add(cmbHedefDil);
             Controls.Add(cmbKaynakDil);
             Controls.Add(txtKaynakMetin);
             Controls.Add(lblDurum);
-            Controls.Add(lblSonuc);
             Controls.Add(btnCevir);
             Name = "Form1";
             Text = "Form1";
@@ -110,10 +112,10 @@
         #endregion
 
         private Button btnCevir;
-        private Label lblSonuc;
-        private Label lblDurum;
         private TextBox txtKaynakMetin;
         private ComboBox cmbKaynakDil;
         private ComboBox cmbHedefDil;
+        private TextBox txtSonuc;
+        private Label lblDurum;
     }
 }
