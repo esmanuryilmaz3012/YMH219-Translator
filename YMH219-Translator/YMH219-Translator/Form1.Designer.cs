@@ -38,7 +38,7 @@
             // 
             // btnCevir
             // 
-            btnCevir.Location = new Point(454, 261);
+            btnCevir.Location = new Point(713, 210);
             btnCevir.Name = "btnCevir";
             btnCevir.Size = new Size(75, 23);
             btnCevir.TabIndex = 0;
@@ -48,18 +48,18 @@
             // 
             // txtKaynakMetin
             // 
-            txtKaynakMetin.Location = new Point(33, 37);
+            txtKaynakMetin.Location = new Point(12, 54);
             txtKaynakMetin.Multiline = true;
             txtKaynakMetin.Name = "txtKaynakMetin";
             txtKaynakMetin.ScrollBars = ScrollBars.Vertical;
-            txtKaynakMetin.Size = new Size(693, 122);
+            txtKaynakMetin.Size = new Size(776, 135);
             txtKaynakMetin.TabIndex = 3;
             // 
             // cmbKaynakDil
             // 
             cmbKaynakDil.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbKaynakDil.FormattingEnabled = true;
-            cmbKaynakDil.Location = new Point(128, 218);
+            cmbKaynakDil.Location = new Point(12, 12);
             cmbKaynakDil.Name = "cmbKaynakDil";
             cmbKaynakDil.Size = new Size(121, 23);
             cmbKaynakDil.TabIndex = 4;
@@ -68,25 +68,25 @@
             // 
             cmbHedefDil.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbHedefDil.FormattingEnabled = true;
-            cmbHedefDil.Location = new Point(255, 237);
+            cmbHedefDil.Location = new Point(12, 245);
             cmbHedefDil.Name = "cmbHedefDil";
             cmbHedefDil.Size = new Size(121, 23);
             cmbHedefDil.TabIndex = 5;
             // 
             // txtSonuc
             // 
-            txtSonuc.Location = new Point(33, 290);
+            txtSonuc.Location = new Point(12, 289);
             txtSonuc.Multiline = true;
             txtSonuc.Name = "txtSonuc";
             txtSonuc.ReadOnly = true;
             txtSonuc.ScrollBars = ScrollBars.Vertical;
-            txtSonuc.Size = new Size(693, 122);
+            txtSonuc.Size = new Size(776, 135);
             txtSonuc.TabIndex = 6;
             // 
             // lblDurum
             // 
             lblDurum.AutoSize = true;
-            lblDurum.Location = new Point(534, 183);
+            lblDurum.Location = new Point(12, 218);
             lblDurum.Name = "lblDurum";
             lblDurum.Size = new Size(44, 15);
             lblDurum.TabIndex = 2;
