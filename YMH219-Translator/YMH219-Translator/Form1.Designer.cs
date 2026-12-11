@@ -39,12 +39,14 @@
             // btnCevir
             // 
             btnCevir.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            btnCevir.BackColor = SystemColors.Window;
+            btnCevir.Font = new Font("Times New Roman", 9F, FontStyle.Regular, GraphicsUnit.Point, 162);
             btnCevir.Location = new Point(713, 210);
             btnCevir.Name = "btnCevir";
             btnCevir.Size = new Size(75, 23);
             btnCevir.TabIndex = 0;
             btnCevir.Text = "Çevir";
-            btnCevir.UseVisualStyleBackColor = true;
+            btnCevir.UseVisualStyleBackColor = false;
             btnCevir.Click += btnCevir_Click;
             // 
             // txtKaynakMetin
@@ -91,7 +93,7 @@
             lblDurum.AutoSize = true;
             lblDurum.Location = new Point(12, 218);
             lblDurum.Name = "lblDurum";
-            lblDurum.Size = new Size(44, 15);
+            lblDurum.Size = new Size(41, 15);
             lblDurum.TabIndex = 2;
             lblDurum.Text = "Durum";
             // 
@@ -99,6 +101,8 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.GhostWhite;
+            BackgroundImage = Properties.Resources._350647520996959927;
             ClientSize = new Size(800, 450);
             Controls.Add(txtSonuc);
             Controls.Add(cmbHedefDil);
@@ -106,6 +110,7 @@
             Controls.Add(txtKaynakMetin);
             Controls.Add(lblDurum);
             Controls.Add(btnCevir);
+            Font = new Font("Times New Roman", 9F, FontStyle.Regular, GraphicsUnit.Point, 162);
             Name = "Translator";
             Text = "Translator";
             Load += Form1_Load;
