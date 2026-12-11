@@ -14,6 +14,10 @@ namespace YMH219_Translator.Services
             string adres = $"https://api.mymemory.translated.net/get?q={Uri.EscapeDataString(metin)}&langpair={kaynakDil}|{hedefDil}";
             string json = await _istemci.GetStringAsync(adres);
             var yanit = JsonSerializer.Deserialize<MyMemoryYanit>(json);
+            if (yanit == null || yanit.ResponseStatus != 200 || yanit.QuotaFinished)
+            {
+                throw new HttpRequestException("Günlük çeviri limitine ulaşıldı veya servis yanıt vermedi.");
+            }
             return yanit?.ResponseData?.TranslatedText ?? "";
         }
     }

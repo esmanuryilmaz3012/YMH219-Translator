@@ -44,6 +44,7 @@
             btnCevir.TabIndex = 0;
             btnCevir.Text = "Çevir";
             btnCevir.UseVisualStyleBackColor = true;
+            btnCevir.Click += btnCevir_Click;
             // 
             // txtKaynakMetin
             // 
