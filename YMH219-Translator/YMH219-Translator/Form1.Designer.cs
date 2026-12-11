@@ -101,8 +101,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.GhostWhite;
-            BackgroundImage = Properties.Resources._350647520996959927;
+            BackColor = Color.FromArgb(192, 192, 255);
             ClientSize = new Size(800, 450);
             Controls.Add(txtSonuc);
             Controls.Add(cmbHedefDil);
