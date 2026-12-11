@@ -1,6 +1,6 @@
 ﻿namespace YMH219_Translator
 {
-    partial class Form1
+    partial class Translator
     {
         /// <summary>
         ///  Required designer variable.
@@ -38,6 +38,7 @@
             // 
             // btnCevir
             // 
+            btnCevir.Anchor = AnchorStyles.Top | AnchorStyles.Right;
             btnCevir.Location = new Point(713, 210);
             btnCevir.Name = "btnCevir";
             btnCevir.Size = new Size(75, 23);
@@ -48,6 +49,7 @@
             // 
             // txtKaynakMetin
             // 
+            txtKaynakMetin.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             txtKaynakMetin.Location = new Point(12, 54);
             txtKaynakMetin.Multiline = true;
             txtKaynakMetin.Name = "txtKaynakMetin";
@@ -75,6 +77,7 @@
             // 
             // txtSonuc
             // 
+            txtSonuc.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             txtSonuc.Location = new Point(12, 289);
             txtSonuc.Multiline = true;
             txtSonuc.Name = "txtSonuc";
@@ -92,7 +95,7 @@
             lblDurum.TabIndex = 2;
             lblDurum.Text = "Durum";
             // 
-            // Form1
+            // Translator
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
@@ -103,8 +106,8 @@
             Controls.Add(txtKaynakMetin);
             Controls.Add(lblDurum);
             Controls.Add(btnCevir);
-            Name = "Form1";
-            Text = "Form1";
+            Name = "Translator";
+            Text = "Translator";
             Load += Form1_Load;
             ResumeLayout(false);
             PerformLayout();

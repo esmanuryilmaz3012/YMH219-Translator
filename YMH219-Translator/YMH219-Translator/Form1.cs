@@ -2,9 +2,9 @@ using YMH219_Translator.Services;
 
 namespace YMH219_Translator
 {
-    public partial class Form1 : Form
+    public partial class Translator : Form
     {
-        public Form1()
+        public Translator()
         {
             InitializeComponent();
         }
